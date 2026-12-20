@@ -13,7 +13,10 @@ It has no dependency on storage, .NET, Node.js, a UI, or an ASR provider.
 WAV/PCM/CoreAudio sources, fixed/energy/Silero segmentation, ASR
 and signal metering are separate crates implementing public `ModuleFactory` and
 `Module` traits. The `sonatry-core-ffi` crate supplies the standard composition
-and a C ABI for language bindings. Core and Sonatry.Data can be embedded separately.
+and a C ABI for [.NET](https://github.com/ToxaKZ/Sonatry.Net) and
+[Node.js](https://github.com/ToxaKZ/Sonatry.Node). The [Unity worker](https://github.com/ToxaKZ/Sonatry.Unity/tree/HEAD/worker)
+uses the Rust crates directly. To keep a searchable archive, add
+[Sonatry.Data](https://github.com/ToxaKZ/Sonatry.Data).
 
 ## Build and verify
 
